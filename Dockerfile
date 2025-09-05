@@ -2,9 +2,9 @@ FROM almalinux
 
 RUN  yum update -y &&  yum install java-11-openjdk -y &&  yum install git -y &&  yum install maven -y
 
-RUN git clone https://github.com/up1/maven_java_web_example.git
+RUN git clone https://github.com/rajputganesh217/DevSecOps_java_maven_SonarQube_cicd.git
 
-WORKDIR $PWD/maven_java_web_example
+WORKDIR $PWD/DevSecOps_java_maven_SonarQube_cicd
 
 RUN mvn clean
 
