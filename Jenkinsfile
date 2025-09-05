@@ -3,7 +3,7 @@ pipeline{
   stages{
     stage("Bulid"){
       steps{
-          echo 'building the project'
+          echo 'building_ the project'
     }
      stage("test"){
        steps{
