@@ -13,7 +13,7 @@ Library   SeleniumLibrary
     Close Browser
 
 แสดงค่า name เป็น Up1
-    Wait Until Element Contains   id:_name    Up1
+    Wait Until Element Contains   id:_name     Up1
 
 แสดงค่า id เป็น 1111
     Wait Until Element Contains   id:_id    1111
